@@ -1,10 +1,9 @@
 # Jilei-hu-matlabcode
-Source code for "A new predictive modeling of accumulation landslide displacements considering its internal factors based on Bayesian vector autoregressive method", submitted to Computers and Geosciences
+Source code for "A Bayesian vector autoregressive forecasting model considering the coupled effects of internal and external factors on colluvial landslide displacement"
 # Bayesian VAR Landslide Prediction Code
 
 ## Manuscript Information
-**Title**: A new predictive modeling of accumulation landslide displacements considering its internal factors based on Bayesian vector autoregressive method  
-**Status**: Submitted to *Computers and Geosciences*  
+**Title**: A Bayesian vector autoregressive forecasting model considering the coupled effects of internal and external factors on colluvial landslide displacement
 **Code DOI**: Will be assigned upon acceptance  
 
 ## Core Functions
